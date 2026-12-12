@@ -1,0 +1,17 @@
+WALLET PARA iPHONE (proyecto de Xcode)
+
+Un archivo .ipa solo se puede crear en una Mac con Xcode y una cuenta de Apple,
+porque Apple exige firmarlo. Este paquete deja todo listo para hacerlo.
+
+Necesitas: una Mac, Xcode (App Store) y Node.js (https://nodejs.org).
+
+1. Descomprime esta carpeta.
+2. Haz doble clic en crear-ios.command (si macOS lo bloquea: clic derecho > Abrir).
+   Se abrira Xcode con el proyecto.
+3. En Xcode: selecciona el proyecto "App" > Signing & Capabilities > Team y elige tu Apple ID.
+4. Conecta tu iPhone, elegilo como destino y pulsa Run (▶). Con Apple ID gratuito
+   la app dura 7 dias; con cuenta Developer de pago, un ano.
+5. Para obtener el .ipa: Product > Archive > Distribute App > Development (o Ad Hoc)
+   > Export. Se guarda un archivo .ipa.
+
+En iPhone la app usa el diseno de celular automaticamente.
